@@ -44,7 +44,7 @@
     <text x="55" y="171" font-size="78" font-weight="800" fill="#f1f6ff">Sabari C</text>
     <rect x="59" y="192" width="355" height="5" rx="2.5" fill="url(#accent)"/>
     <text x="58" y="244" font-size="25" font-weight="600" fill="#d5e4ff">AI &amp; Data Science Student</text>
-    <text x="58" y="279" font-size="18" fill="#a9bbd7">Small language models · NLP · Local AI</text>
+    <text x="58" y="279" font-size="18" fill="#a9bbd7">Web Development · Full-Stack · AI</text>
     <text x="58" y="333" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#7f9cb9">BUILD  /  EVALUATE  /  IMPROVE</text>
     <text x="846" y="345" font-family="Consolas, monospace" font-size="12" letter-spacing="2" fill="#b6a8ff">NEURAL NETWORK</text>
   </g>
