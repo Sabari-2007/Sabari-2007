@@ -3,61 +3,44 @@
 </p>
 
 <p align="center">
-  <b>AI ENGINEERING</b> &nbsp;·&nbsp; <b>LANGUAGE MODELS</b> &nbsp;·&nbsp; <b>FULL-STACK</b>
+  <b>WEB DEVELOPMENT</b> &nbsp;·&nbsp; <b>FULL-STACK</b> &nbsp;·&nbsp; <b>AI & DATA SCIENCE</b>
 </p>
 
-## ✦ About
+## ✦ About me
 
-I'm Sabari, a B.Tech AI & Data Science student graduating in 2028. I build web applications and explore compact language models that run locally. My current focus is English, Tamil and Tanglish language understanding.
+I'm Sabari, a B.Tech AI & Data Science student graduating in 2028. I enjoy building responsive web applications and exploring practical AI and data analysis.
+
+## ⌘ My tech stack
+
+<p align="center"><b>Frontend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react&amp;theme=dark" alt="HTML, CSS, JavaScript, React">
+</p>
+<p align="center">HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React</p>
+
+<p align="center"><b>Backend</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=express,spring&amp;theme=dark" alt="Express and Spring Boot">
+</p>
+<p align="center">Express &nbsp;·&nbsp; Spring Boot</p>
 
 ## ◈ Project spotlight
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 TamilMind-SLM</h3>
-      <p><b>PLANNED RESEARCH</b></p>
-      <p>A compact Transformer for English, Tamil and Tanglish assistant commands.</p>
-      <p>Planned experiments cover intent classification, language-wise F1, CPU latency and memory use.</p>
+      <h3>🏆 Sloreca Hackathon</h3>
+      <p>Hackathon project exploring workplace intelligence and calendar integration.</p>
+      <p><b>TypeScript · JavaScript</b></p>
+      <p><a href="https://github.com/Sabari-2007/Sloreca-Hackathon">View repository →</a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 Jarvis Local SLM</h3>
-      <p><b>PROTOTYPE</b></p>
-      <p>A CPU-first language-model experiment with custom byte-level tokenization, Transformer training and local commands.</p>
-      <p>The demo is small and its generated text remains limited.</p>
+      <h3>📺 Vibe-CTV</h3>
+      <p>A self-serve connected TV and streaming advertising platform for Indian MSMEs.</p>
+      <p><b>TypeScript</b></p>
+      <p><a href="https://github.com/Sabari-2007/Vibe-CTV">View repository →</a></p>
     </td>
   </tr>
 </table>
 
-## ◇ Selected web projects
-
-- [Vibe-CTV](https://github.com/Sabari-2007/Vibe-CTV)
-- [NEXUS Dashboard Project](https://github.com/Sabari-2007/NEXUS-Dashboard-Project)
-
-## ▣ AI development workflow
-
-<p align="center">
-  <img src="./lab.svg" alt="Data, tokenize, train and evaluate workflow" width="100%">
-</p>
-
-## ⌘ Technical toolkit
-
-| Area | Tools and interests |
-| --- | --- |
-| Languages | `Python` `JavaScript` `TypeScript` `SQL` |
-| AI & NLP | `NumPy` `Transformers` `Tokenization` `Machine Learning` |
-| Web | `HTML` `CSS` `React` `Node.js` |
-| Data & automation | `Excel` `Data Visualization` `Power Apps` |
-| Workflow | `Git` `GitHub` |
-
-## ◎ Current milestones
-
-- [x] Explore a local Transformer training pipeline
-- [x] Build a bilingual tokenizer prototype
-- [ ] Collect and annotate intent examples
-- [ ] Train and evaluate TamilMind-SLM
-- [ ] Write a reproducible research paper
-
-<p align="center">
-  <b>Learning by building, testing and improving.</b>
-</p>
+<p align="center"><b>Building, learning and shipping projects.</b></p>
