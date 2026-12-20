@@ -1,28 +1,42 @@
 <p align="center">
-    <img src="./profile-banner.svg" alt="Sabari C | AI and Data Science student" width="100%">
+  <img src="./profile-banner.svg" alt="Sabari C | Full-stack developer and AI & Data Science student" width="100%">
 </p>
 
 <p align="center">
-  <b>WEB DEVELOPMENT</b> &nbsp;·&nbsp; <b>FULL-STACK</b> &nbsp;·&nbsp; <b>AI & DATA SCIENCE</b>
+  <b>FULL-STACK DEVELOPER</b> &nbsp;·&nbsp; <b>POWER APPS DEVELOPER</b> &nbsp;·&nbsp; <b>AI AUTOMATION</b>
 </p>
 
 ## ✦ About me
 
-I'm Sabari, a B.Tech AI & Data Science student graduating in 2028. I enjoy building responsive web applications and exploring practical AI and data analysis.
+I'm Sabari, a B.Tech AI & Data Science student graduating in 2028. I build responsive full-stack applications, develop low-code solutions with Power Apps, and explore AI-powered workflows using Power Automate.
 
 ## ⌘ My tech stack
 
-<p align="center"><b>Frontend</b></p>
+<p align="center"><b>Web development</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&amp;theme=dark" alt="HTML, CSS, JavaScript, React">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,express,spring&theme=dark" alt="HTML, CSS, JavaScript, React, Express, Spring Boot">
 </p>
-<p align="center">HTML &nbsp;·&nbsp; CSS &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React</p>
+<p align="center">HTML · CSS · JavaScript · React · Express · Spring Boot</p>
 
-<p align="center"><b>Backend</b></p>
+<p align="center"><b>Programming, databases & tools</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=express,spring&amp;theme=dark" alt="Express and Spring Boot">
+  <img src="https://skillicons.dev/icons?i=python,mongodb,linux&theme=dark" alt="Python, MongoDB, Linux">
 </p>
-<p align="center">Express &nbsp;·&nbsp; Spring Boot</p>
+<p align="center">Python · MongoDB · Linux</p>
+
+<p align="center"><b>AI & generative AI</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Generative_AI-6D28D9?style=for-the-badge" alt="Generative AI">
+  <img src="https://img.shields.io/badge/LLMs-2563EB?style=for-the-badge" alt="Large language models">
+  <img src="https://img.shields.io/badge/RAG-0891B2?style=for-the-badge" alt="Retrieval augmented generation">
+</p>
+
+<p align="center"><b>Power Platform & automation</b></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge" alt="Power Apps">
+  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge" alt="Power Automate">
+  <img src="https://img.shields.io/badge/AI_Automation-0F766E?style=for-the-badge" alt="AI automation">
+</p>
 
 ## ◈ Project spotlight
 
