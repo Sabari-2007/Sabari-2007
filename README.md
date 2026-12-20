@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./hero.svg" alt="Sabari C | AI and Data Science student" width="100%">
+    <img src="./profile-banner.svg" alt="Sabari C | AI and Data Science student" width="100%">
 </p>
 
 <p align="center">
