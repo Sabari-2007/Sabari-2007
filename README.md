@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>FULL-STACK DEVELOPER</b> &nbsp;·&nbsp; <b>POWER APPS DEVELOPER</b> &nbsp;·&nbsp; <b>AI AUTOMATION</b>
+    <b>FULL-STACK DEVELOPER</b> &nbsp;·&nbsp; <b>AI ENGINEER</b> &nbsp;·&nbsp; <b>POWER APPS DEVELOPER</b> &nbsp;·&nbsp; <b>AI AUTOMATION</b>
 </p>
 
 ## ✦ About me
